@@ -12,6 +12,45 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    /* Título "Controles" e headings da sidebar */
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] h4 {
+        color: #F5F5F5 !important;
+    }
+
+    /* Placeholder e texto digitado no campo do chat */
+    div[data-testid="stChatInput"] textarea,
+    div[data-testid="stChatInput"] textarea:focus {
+        color: #FFFFFF !important;
+    }
+
+    div[data-testid="stChatInput"] textarea::placeholder,
+    div[data-testid="stChatInput"] textarea::-webkit-input-placeholder {
+        color: #9CA3AF !important;
+        opacity: 1 !important;
+    }
+
+    /* Botão da setinha de enviar */
+    div[data-testid="stChatInput"] button,
+    div[data-testid="stChatInput"] button[data-testid="stChatInputSubmitButton"] {
+        background-color: #1D4ED8 !important;
+        color: #FFFFFF !important;
+        border: 1px solid #3B82F6 !important;
+    }
+
+    div[data-testid="stChatInput"] button svg,
+    div[data-testid="stChatInput"] button[data-testid="stChatInputSubmitButton"] svg {
+        fill: #FFFFFF !important;
+        stroke: #FFFFFF !important;
+        color: #FFFFFF !important;
+    }
+
+    div[data-testid="stChatInput"] button:hover {
+        background-color: #3B82F6 !important;
+    }
+    
     /* Tabelas no chat: cabeçalho, células e textos com alto contraste */
     div[data-testid="stChatMessage"] table,
     div[data-testid="stChatMessage"] th,
