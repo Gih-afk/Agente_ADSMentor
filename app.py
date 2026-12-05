@@ -102,6 +102,50 @@ st.markdown(
         border: 1px solid #3B82F6A6 !important;
     }
 
+    /* Garante texto claro na área principal e nos balões do chat */
+    div[data-testid="stChatMessage"] p,
+    div[data-testid="stChatMessage"] li,
+    div[data-testid="stChatMessage"] h1,
+    div[data-testid="stChatMessage"] h2,
+    div[data-testid="stChatMessage"] h3,
+    div[data-testid="stChatMessage"] h4,
+    div[data-testid="stChatMessage"] span,
+    div[data-testid="stChatMessage"] strong {
+        color: #F5F5F5 !important;
+    }
+
+    /* Código inline (`final`, `String`, etc.) */
+    :not(pre) > code {
+        background-color: #1A2234 !important;
+        color: #93C5FD !important;
+        border: 1px solid rgba(59, 130, 246, 0.35) !important;
+        border-radius: 4px;
+        padding: 2px 5px;
+    }
+
+    /* Blocos de código (```java ... ```) em fundo preto com borda azul */
+    div[data-testid="stCodeBlock"],
+    div[data-testid="stCodeBlock"] > div,
+    div[data-testid="stCodeBlock"] pre,
+    div[data-testid="stCodeBlock"] code,
+    pre,
+    code {
+        background-color: #090C12 !important;
+        color: #E5E7EB !important;
+    }
+
+    div[data-testid="stCodeBlock"] {
+        border: 1px solid rgba(59, 130, 246, 0.45) !important;
+        border-radius: 8px !important;
+    }
+
+    /* Botão de copiar dentro do bloco de código */
+    div[data-testid="stCodeBlock"] button {
+        background-color: #141821 !important;
+        color: #93C5FD !important;
+        border: 1px solid rgba(59, 130, 246, 0.4) !important;
+    }
+
     /* Botões */
     div.stButton > button {
         background-color: #3B82F6;
