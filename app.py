@@ -12,6 +12,40 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    /* Tabelas no chat: cabeçalho, células e textos com alto contraste */
+    div[data-testid="stChatMessage"] table,
+    div[data-testid="stChatMessage"] th,
+    div[data-testid="stChatMessage"] td,
+    div[data-testid="stChatMessage"] blockquote {
+        color: #F5F5F5 !important;
+    }
+
+    div[data-testid="stChatMessage"] th {
+        background-color: #161B26 !important;
+        color: #FFFFFF !important;
+    }
+
+    div[data-testid="stChatMessage"] td {
+        background-color: #11141C !important;
+        color: #E5E7EB !important;
+    }
+
+    /* Borda externa do chat input: azul quando em foco (e sem borda vermelha) */
+    div[data-testid="stChatInput"],
+    div[data-testid="stChatInput"] > div,
+    div[data-testid="stChatInput"]:focus-within,
+    div[data-testid="stChatInput"] > div:focus-within {
+        border-color: #3B82F6 !important;
+        outline-color: #3B82F6 !important;
+        box-shadow: none !important;
+    }
+
+    div[data-testid="stChatInput"] textarea:focus {
+        border: 1px solid #3B82F6 !important;
+        outline: none !important;
+        box-shadow: 0 0 0 1px #3B82F6 !important;
+    }
+    
     /* Fundo principal com padrão geométrico SVG bem sutil em azul */
     .stApp {
         background-color: #0A0A0A;
