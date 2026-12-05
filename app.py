@@ -90,7 +90,7 @@ st.markdown(
     div[data-testid="stChatInput"] textarea {
         background-color: #141414 !important;
         color: #FFFFFF !important;
-        border: 1px solid rgba(59, 130, 246, 0.65) !important;
+        border: 1px solid #3B82F6A6 !important;
     }
 
     /* Botões */
