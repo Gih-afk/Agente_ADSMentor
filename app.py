@@ -86,6 +86,15 @@ st.markdown(
         backdrop-filter: blur(4px);
     }
 
+    /* Rodapé inferior e área externa do chat input */
+    div[data-testid="stBottom"],
+    div[data-testid="stBottom"] > div,
+    div[data-testid="stChatInput"],
+    div[data-testid="stChatInput"] > div {
+        background-color: #0A0A0A !important;
+        color: #FFFFFF !important;
+    }
+
     /* Campo de entrada do chat */
     div[data-testid="stChatInput"] textarea {
         background-color: #141414 !important;
